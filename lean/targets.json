@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012623-C76C-FourCycleSixCycleSeparateFiniteAndCountableEdgeColorings",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "b508e95b35a52eeb8d83998f25601589dd7190798c48ca9aa88fb2f549130109",
+      "source": {
+        "revision": "1128fbaec672a88fa47474d1751a196cbc6113d1",
+        "path": "README.md",
+        "sha256": "56c5f3aa6ae93adc1aa4c3c53c3da9c30c97d8ce94124257f3f5b45adb1a7691",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal",
+          "Jaroslav Nešetřil",
+          "Vojtěch Rödl"
+        ],
+        "locator": "Problem 5, printed page 225 (PDF page 3), first paragraph, the four-cycle and six-cycle counterexample",
+        "prior_credit": "Erdős and Hajnal obtained the avoiding countable coloring from a countable union of trees. Nešetřil and Rödl established the finite-color forcing conclusion."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $C_k$ be the cycle of length $k$. The ordered pair $(C_4,C_6)$ satisfies both conditions below.\n\n1. For every integer $n\\geq 1$, there exists a graph $H$ with no copy of $C_4$ such that every $n$-coloring of its edges contains a monochromatic copy of $C_6$.\n2. Every graph $H$ with no copy of $C_4$ admits an edge coloring with $\\aleph_0$ available colors that has no monochromatic copy of $C_6$.",
+          "title": "Four-cycle and six-cycle counterexample for edge coloring (Erdős Problem 596)",
+          "value": "The target verifies both coloring properties for the named cycle pair. Together they give an explicit counterexample to the original conjecture."
+        },
+        "zh": {
+          "statement": "设 $C_k$ 为长度为 $k$ 的环。有序对 $(C_4,C_6)$ 满足以下两个条件。\n\n1. 对每个整数 $n\\geq 1$，都存在一个不含 $C_4$ 副本的图 $H$，使得任意用 $n$ 种颜色给它的边染色都会出现单色的 $C_6$ 副本。\n2. 每个不含 $C_4$ 副本的图 $H$ 都能用 $\\aleph_0$ 种可用颜色给边染色，使其中没有单色的 $C_6$ 副本。",
+          "title": "边染色中的四环与六环反例（Erdős 第 596 题）",
+          "value": "该命题验证这对环同时具备两条染色性质，从而给出原猜想的具体反例。"
+        }
+      }
+    }
+  }
 }
